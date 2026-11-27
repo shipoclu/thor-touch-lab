@@ -1,5 +1,10 @@
 # Thor Touch Lab
 
+## Use at your own risk
+
+I take no responsibility for how you use this software or for any damage it
+causes, including breaking your system or erasing all your data.
+
 Thor Touch Lab is an arm64 AppKit application for checking direct AppKit touchscreen delivery on macOS. It opens one movable window per display and labels each window with its CoreGraphics display ID. Each canvas keeps its own contacts and graphic pose.
 
 ## Build and open
