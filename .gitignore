@@ -1,0 +1,14 @@
+/out/
+/build/
+/dist/
+.DS_Store
+*.app/
+*.zip
+*.dmg
+*.o
+*.dSYM/
+*.log
+.env
+.env.*
+*.key
+*.pem
